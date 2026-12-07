@@ -1,0 +1,30 @@
+# Secretos y credenciales
+.env
+*.env
+token.env
+client_secrets.json
+token.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Bitácoras generadas en ejecución
+logs/*.jsonl
+logs/*.log
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

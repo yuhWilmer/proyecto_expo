@@ -1,0 +1,26 @@
+id,fecha,solicitante,sede_colonia,descripcion,area_responsable,urgencia,estatus,procesado
+SOL-001,2026-11-01,María González,Campus Norte,Fuga grave de agua en los sanitarios del edificio B que inunda el pasillo principal,Infraestructura,Alta,Pendiente,SI
+SOL-002,2026-11-02,Carlos Ramírez,Facultad de Ingeniería,Solicitud de constancia oficial de estudios para trámite de beca estatal,Servicios Escolares,Media,En proceso,SI
+SOL-003,2026-11-02,Lucía Fernández,Colonia Centro,Luminarias apagadas desde hace una semana en la calle Hidalgo esquina Morelos,Atencion Ciudadana,Alta,Pendiente,SI
+SOL-004,2026-11-03,Jorge Mendoza,Biblioteca Central,Caída total de la red WiFi en el segundo piso y salas de cómputo,Sistemas,Alta,En proceso,SI
+SOL-005,2026-11-04,Ana Torres,Preparatoria Juárez,Solicitud de corrección de calificación errónea en el historial académico,Servicios Escolares,Media,Pendiente,SI
+SOL-006,2026-11-05,Pedro Morales,Colonia San José,Bache profundo frente a la escuela primaria que provoca accidentes de tránsito,Atencion Ciudadana,Alta,Pendiente,SI
+SOL-007,2026-11-06,Sofía Herrera,Campus Norte,Aire acondicionado descompuesto en el auditorio principal,Infraestructura,Media,En proceso,SI
+SOL-008,2026-11-07,Diego Castillo,Facultad de Ingeniería,Error 500 al intentar subir tareas en la plataforma virtual Moodle,Sistemas,Alta,Resuelta,SI
+SOL-009,2026-11-08,Elena Vargas,Colonia Jardines del Sol,Recolección de basura retrasada por cuatro días en el sector poniente,Atencion Ciudadana,Media,Resuelta,SI
+SOL-010,2026-11-09,Ricardo Silva,Biblioteca Central,Sillas rotas y mesas inestables en el área de lectura silenciosa,Infraestructura,Baja,Pendiente,SI
+SOL-011,2026-11-10,Valeria Cruz,Preparatoria Juárez,Restablecimiento de contraseña institucional bloqueada tras múltiples intentos,Sistemas,Baja,Resuelta,SI
+SOL-012,2026-11-11,Fernando Ortega,Campus Norte,Solicitud de baja temporal por motivos médicos con justificante adjunto,Servicios Escolares,Alta,En proceso,SI
+SOL-013,2026-11-12,Gabriela Reyes,Colonia Centro,Semáforo desincronizado en el cruce principal generando embotellamientos,Atencion Ciudadana,Alta,En proceso,SI
+SOL-014,2026-11-13,Miguel Ángel Soto,Facultad de Ingeniería,Cortocircuito y olor a quemado en el tablero eléctrico del laboratorio 3,Infraestructura,Alta,Pendiente,SI
+SOL-015,2026-11-14,Patricia Luna,Colonia San José,Poda de árboles cuyas ramas obstaculizan el cableado eléctrico de la avenida,Atencion Ciudadana,Media,Pendiente,SI
+SOL-016,2026-11-15,Andrés Navarro,Campus Norte,Actualización de licencias de software estadístico en el centro de cómputo,Sistemas,Media,En proceso,SI
+SOL-017,2026-11-16,Claudia Paredes,Preparatoria Juárez,Trámite de reposición de credencial escolar extraviada,Servicios Escolares,Baja,Resuelta,SI
+SOL-018,2026-11-17,Roberto Domínguez,Colonia Jardines del Sol,Fuga en toma domiciliaria de agua potable desperdiciando cientos de litros,Infraestructura,Alta,En proceso,SI
+SOL-019,2026-11-18,Mónica Aguilar,Biblioteca Central,Solicitud de préstamo interbibliotecario de tesis de posgrado,Servicios Escolares,Baja,Resuelta,SI
+SOL-020,2026-11-19,Héctor Peña,Facultad de Ingeniería,Lentitud extrema en el sistema de inscripciones en línea durante horas pico,Sistemas,Alta,Pendiente,SI
+SOL-021,2026-11-20,Isabel Medina,Colonia Centro,Solicitud de pintura y señalización en pasos peatonales frente al parque,Atencion Ciudadana,Baja,Pendiente,SI
+SOL-022,2026-11-21,Raúl Espinosa,Campus Norte,Techo con filtraciones de lluvia en el salón 204 dañando el proyector,,,Pendiente,NO
+SOL-023,2026-11-22,Carmen Delgado,Preparatoria Juárez,No puedo descargar mi boleta de calificaciones del portal de alumnos desde ayer,,,Pendiente,NO
+SOL-024,2026-11-23,Óscar Fuentes,Colonia San José,Alcantarilla sin tapa en la esquina de avenida Reforma representa peligro urgente,,,Pendiente,NO
+SOL-025,2026-11-24,Daniela Romero,Biblioteca Central,Solicito información sobre los requisitos para titulación por promedio,,,Pendiente,NO

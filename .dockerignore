@@ -1,0 +1,25 @@
+# Secretos y credenciales (NUNCA incluir en la imagen Docker)
+.env
+*.env
+token.env
+client_secrets.json
+token.json
+credentials.json
+
+# Control de versiones y archivos de desarrollo
+.git/
+.gitignore
+.dockerignore
+README.md
+pruebas/
+logs/
+
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.vscode/
+.idea/
